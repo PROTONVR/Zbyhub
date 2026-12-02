@@ -1,0 +1,17 @@
+Third-party components bundled in this directory
+
+@ffmpeg/ffmpeg 0.12.15
+- Browser-side FFmpeg.wasm wrapper: ffmpeg.js and 814.ffmpeg.js
+- License: MIT; see MIT.txt.
+- Package: https://www.npmjs.com/package/@ffmpeg/ffmpeg/v/0.12.15
+- Source: https://github.com/ffmpegwasm/ffmpeg.wasm
+
+@ffmpeg/core 0.12.10
+- FFmpeg WebAssembly runtime: ffmpeg-core.js and ffmpeg-core.wasm
+- License: GPL-2.0-or-later; see GPL-2.0.txt.
+- Package: https://www.npmjs.com/package/@ffmpeg/core/v/0.12.10
+- Source and build scripts: https://github.com/ffmpegwasm/ffmpeg.wasm/tree/v0.12.10
+- FFmpeg source: https://github.com/FFmpeg/FFmpeg
+
+FFmpeg is distributed under the GNU General Public License. The corresponding
+source and build information are available from the upstream projects above.
